@@ -38,10 +38,12 @@ Analytics graph :
 
 
 TASK 4
------Created a wiki page for lab assignment through GitHub.
+-----
+Created a wiki page for lab assignment through GitHub.
 ![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/wiki_lab1.PNG)
 
 TASK 5
+-------
  Class diagram for bank ATM
 
 
