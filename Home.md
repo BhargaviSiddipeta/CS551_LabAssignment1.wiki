@@ -46,6 +46,8 @@ TASK 5
 -------
  Class diagram for bank ATM
 
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/BankATM.PNG)
+
 
 
 
