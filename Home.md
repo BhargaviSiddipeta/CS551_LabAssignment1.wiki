@@ -12,25 +12,25 @@ In the Select Deployment Target window, click Create New Virtual Device.
 On the Android Virtual Device (AVD) screen, select the settings and click finish
 Select Deployment Target dialog, select the device you just created and click OK.
 
-XXXXXXXXXXXXXXXX
-XXXXXXXXXXXXXXXXXXXXX
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/HELLO%20WORLD.PNG)
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/hello%20world%20final.PNG)
+
 Hello World!" displayed in the app running on the emulator.
 
 Create a repository by name "CS551_LabAssignment1"
 https://github.com/BhargaviSiddipeta/CS551_LabAssignment1
-XXXXXXXXXXXXXXXXXXXX
-
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/repoForLab1.PNG)
 
 
 3.Created a board, 3 iterations, 5 tasks.
-
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/milestone.PNG)
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/board2.PNG)
 
 Analytics graph :
-
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/board1.PNG)
 
 4.Created a wiki page for lab assignment through GitHub.
-Have put the screenshots of analytics graph under documentation directory in the local and synchronized it to remote GitHub ! 
-
+![](https://github.com/BhargaviSiddipeta/CS551_LabAssignment1/blob/master/Documentation/wiki_lab1.PNG)
 
 5. Class diagram for bank ATM
 
